@@ -4,7 +4,7 @@
 
 I take a product from a rough idea to something people use: web, mobile and backend, mostly in TypeScript.
 
-**[ziyangh.com](https://ziyangh.com)** · [LinkedIn](https://www.linkedin.com/in/william-huang-29a37916a/) · [LeetCode](https://leetcode.com/u/williamhzy99/) · [Email](mailto:willhzy99@gmail.com)
+**[ziyangh.com](https://ziyangh.com)** · [LinkedIn](https://www.linkedin.com/in/william-huang-29a37916a/)
 
 ### What I've built
 
