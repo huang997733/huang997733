@@ -1,5 +1,5 @@
 <a href="https://ziyangh.com">
-  <img src="assets/banner.svg" alt="William Huang, software engineer at AI Build" width="100%" />
+  <img src="assets/banner.svg" alt="William Huang, software engineer" width="100%" />
 </a>
 
 I take a product from a rough idea to something people use: web, mobile and backend, mostly in TypeScript.
