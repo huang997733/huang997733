@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 168" width="846" height="168" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">William Huang, software engineer at AI Build</title>
+  <!-- The same graphite, hairline and amber as ziyangh.com. -->
+  <rect x="0.5" y="0.5" width="845" height="167" rx="10" fill="#0f1114" stroke="#2b3037"/>
+  <line x1="44" y1="40" x2="44" y2="128" stroke="#4a515b"/>
+  <line x1="44" y1="71" x2="68" y2="71" stroke="#f2b84b" stroke-width="1.5"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="84" y="86" font-size="42" font-weight="600" letter-spacing="-1" fill="#eef0f3">William Huang</text>
+    <text x="85" y="119" font-size="18" fill="#a3a8b0">Software engineer at AI Build</text>
+  </g>
+  <text x="802" y="119" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#6db3f2">ziyangh.com</text>
+</svg>
